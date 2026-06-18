@@ -168,11 +168,12 @@ Fetch a single return request by its numeric ID.
 
 ## 🤖 AI-Assisted Development
 
-This project was developed with AI assistance:
+AI-Assisted Development
 
-- **GitHub Copilot / ChatGPT** were used during development.
-- AI helped generate boilerplate code, API structure, validation logic, and UI components.
-- Final testing, debugging, and customization were performed manually.
+This project was developed using AI-assisted tools including ChatGPT and GitHub Copilot. These tools helped generate the initial project structure, API endpoints, validation logic, and frontend components. AI assistance accelerated development by providing code suggestions and implementation guidance.
+
+The generated code was reviewed, customized, tested, and debugged manually. Integration between the frontend, backend, and database was implemented and verified through testing to ensure the application met the specified requirements.
+
 
 ---
 
